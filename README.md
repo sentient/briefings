@@ -9,6 +9,8 @@
 </p>
 
 <p align="center">
+  <a href="https://sentient.github.io/briefings/"><strong>Web Reader</strong></a> ·
+  <a href="https://sentient.github.io/briefings/feed.xml">RSS Feed</a> ·
   <a href="https://github.com/sentient">Observatory Profile</a> ·
   <a href="https://x.com/sentient">@sentient on X</a>
 </p>
@@ -21,22 +23,22 @@
 
 * **Primary sources first** — Grounded in empirical datasets, peer-reviewed studies, and institutional economic research (Stanford HAI, OECD, IMF, World Bank, NBER, Pew, WEF, Brookings, RAND, McKinsey).
 * **Balanced framing** — Examines concrete productivity and societal upsides alongside structural transition frictions, explicitly noting where serious researchers disagree.
-* **Human-governed PR workflow** — AI agents scan literature and draft editions via Pull Requests; a human editor verifies sources, tone, and framing before merging.
+* **Human-governed PR workflow** — AI agents scan literature and draft editions via Pull Requests; a human editor verifies sources, tone, and framing before merging. Merging to `main` automatically publishes to [sentient.github.io/briefings](https://sentient.github.io/briefings/).
 
 ---
 
 ### Published Briefings
 
-| Issue | Date | Title | Horizons Covered |
+| Issue | Date | Title | Formats |
 | :---: | :---: | :--- | :--- |
-| **#001** | 2026-12-31 | [Economic & Social Impact of AI Progress Across Three Time Horizons](./briefings/001-ai-economic-social-horizons/README.md) | 1 yr · 2–3 yrs · 5–10 yrs |
+| **#001** | 2026-12-31 | [Economic & Social Impact of AI Progress Across Three Time Horizons](https://sentient.github.io/briefings/001-ai-economic-social-horizons/) | [Web](https://sentient.github.io/briefings/001-ai-economic-social-horizons/) · [Markdown](./briefings/001-ai-economic-social-horizons/README.md) |
 
 ---
 
 ### How to Subscribe or Contribute
 
-* **Watch this repo** (e.g., *Watch → Custom → Releases* or watch PRs) to follow new editions as they are reviewed and published.
-* **Open an Issue or PR** if you spot a primary study worth covering, a data correction, or a perspective that sharpens the analysis.
+* **Web & RSS:** Read cleanly at [sentient.github.io/briefings](https://sentient.github.io/briefings/) or subscribe via [RSS](https://sentient.github.io/briefings/feed.xml).
+* **GitHub:** Watch this repo or open an Issue / Pull Request if you spot a primary study worth covering, a data correction, or a counter-perspective that sharpens the analysis.
 
 ---
 
